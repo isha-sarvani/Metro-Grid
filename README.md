@@ -1,6 +1,6 @@
 # Metro Grid
 
-Early warning for metro air compressors (APU), built for our FML mini-project on the MetroPT-3 and MetroPT2 datasets.
+This Project was our submission for the Fundamentals of Machine Learning Course , Its a Early warning for metro air compressors (APU), built for our FML mini-project on the MetroPT-3 and MetroPT2 datasets.
 
 Sign in, watch trains move around a schematic network, and see the health-index model's verdict for each one. The autoencoder (trained in the project notebook on Train A's healthy period) runs in the browser on the real per-minute features. The **Model** tab compares the browser's output with the notebook's, minute by minute.
 
