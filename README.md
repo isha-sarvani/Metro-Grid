@@ -2,6 +2,9 @@
 
 This Project was our submission for the Fundamentals of Machine Learning Course , Its a Early warning for metro air compressors (APU), built for our FML mini-project on the MetroPT-3 and MetroPT2 datasets.
 
+<img width="1291" height="637" alt="Screenshot 2026-12-09 at 9 34 21 AM" src="https://github.com/user-attachments/assets/b36d0dc3-f540-4ffd-8758-bdbdd2c413bf" />
+
+
 Sign in, watch trains move around a schematic network, and see the health-index model's verdict for each one. The autoencoder (trained in the project notebook on Train A's healthy period) runs in the browser on the real per-minute features. The **Model** tab compares the browser's output with the notebook's, minute by minute.
 
 - `index.html`: the app (open it from a web server, not by double-clicking, because it loads the files in `data/`)
